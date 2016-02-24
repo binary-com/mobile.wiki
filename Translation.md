@@ -1,8 +1,9 @@
-The two scripts **(po2json.sh and json2po.sh)** are used to convert our json language files to weblate po files and the way around
+The two scripts **(po2json.sh and json2po.sh)** are used to convert our json language files to weblate po files and the other way around.
+Both scripts are to be called in the root of the mobile project. If you're going to use them in your own project please make sure the directories inside the scripts match your project.
+Both scripts assume there are dev and translation branches and use them. 
+
 Please make sure to install translation toolkit first: 
 [http://translate-toolkit.readthedocs.org/en/latest/index.html](http://translate-toolkit.readthedocs.org/en/latest/index.html)
-Both scripts are to be called in the root of the mobile project. If you're going to use them in your own project please make sure the directories match your project.
-Both scripts assume there are dev and translation branches and use them. 
 
 ## json2po.sh:
 Creates po files to be uploaded in weblate to translate, in case of update to the en.json file (in the dev branch) it uses previous revision of the translated files to creates the new po files with the recent updates. The script accepts no argument.
