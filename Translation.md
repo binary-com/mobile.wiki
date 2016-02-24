@@ -12,9 +12,11 @@ Creates po files to be uploaded in weblate to translate, in case of update to th
 ## po2json.sh:
 Converts po files to json files which are used in the application. It adds the phrases which don't exist in the current translation files from en.json unless it's called with a directoryas destination (which is the case in the json2po.sh script).
 ### Usage:
+
 Updates the dev branch:
 * ./po2json.sh (Assumes that all translations are complete)
 * ./po2json.sh pl,ru,vi (Assumes that translations for languages Polish, Russian and Vietnamese are complete respectively) 
+
 Used in the json2po.sh script (copies files to the dst_folder):
 * ./po2json.sh dst_folder (same as above)
 * ./po2json.sh pl,ru,vi dst_folder (same as above)
