@@ -6,12 +6,12 @@ Please make sure to install translation toolkit first:
 [http://translate-toolkit.readthedocs.org/en/latest/index.html](http://translate-toolkit.readthedocs.org/en/latest/index.html)
 
 ## json2po.sh:
-Creates po files to be uploaded in weblate to translate, in case of update to the en.json file (in the dev branch) it uses previous revision of the translated files to creates the new po files with the recent updates. The script accepts no argument.
+Creates po files to be uploaded in weblate to translate, in case of update to the en.json file (in the dev branch) it uses previous revision of the translated files to create the new po files with the recent updates. The script accepts no argument.
 ### Usage:
 * ./json2po.sh (Updates the translation branch with the updated po files)
 
 ## po2json.sh:
-Converts po files to json files which are used in the application. It adds the phrases which don't exist in the current translation files from en.json unless it's called with a directoryas destination (which is the case in the json2po.sh script).
+Converts po files to json files which are used in the application. It adds the phrases which don't exist in the current translation files from en.json unless it's called with a directory as destination (which is the case in the json2po.sh script).
 ### Usage:
 
 Updates the dev branch:
