@@ -21,3 +21,16 @@ Updates the dev branch:
 Used in the json2po.sh script (copies files to the dst_folder):
 * ./po2json.sh dst_folder (same as above)
 * ./po2json.sh pl,ru,vi dst_folder (same as above)
+
+## po2json.sh involved actions
+
+### Updating the language files with latest translations
+The process is a bit tricky because the po2json.sh script **does not** check the completed translations automatically and by updating the language files with incomplete translations the script replaces incomplete phrases with empty strings. Therefore you need to track the completeness of translations to make sure you are running the po2json.sh **only for completed languages** (see above).
+
+## json2po.sh involved actions
+If you need to run a po2json.sh action please make sure to do that **before** running json2po.sh tasks **not after** because by doing json2po.sh you are changing po files and therefore you are changing all or some of the translation files to be incomplete, and running po2json.sh for incomplete translations is not safe (see above). 
+### Adding a new language
+Adding a new language is as simple as copying en.json to the [short name of the new language].json, then commiting this change and running json2po.sh in the translation branch.
+
+### Updating translation branch with recent changes in dev
+You need to update the translation branch every time you make a change in the dev branch in order to deliver those changes to the translators to translate. This process is as simple as running json2po.sh in the translation branch. 
